@@ -33,6 +33,8 @@
 | **IG 影片下載** | 貼上公開 Instagram Reels 或影片貼文網址，解析並下載 MP4，支援手機與電腦瀏覽器。 | [線上使用](https://igdownload.tw-chengde.com/) |
 | **Emoji 好好用（表情符號搜尋與複製）** | 依分類瀏覽表情符號，支援 12 種語言搜尋、一鍵複製、收藏與膚色切換。 | [線上使用](https://emoji.tw-chengde.com/) |
 | **PDF Studio｜PDF 工具箱** | 提供 28 種 PDF 工具，支援合併、拆分、格式轉換、OCR 文字辨識與數位簽署，檔案在瀏覽器內處理。 | [線上使用](https://pdf.tw-chengde.com/) |
+| **KFC 優惠券查詢** | 每天自動整理肯德基台灣的優惠代碼，可依品項、外帶外送、餐期與預算篩選，一鍵複製或分享代碼。 | [線上使用](https://kfc.tw-chengde.com/) |
+| **必勝客優惠碼** | 每天自動檢查必勝客台灣官網優惠，依官網分類列出優惠碼，一鍵複製或直接前往訂購。 | [線上使用](https://pizzahut.tw-chengde.com/) |
 
 ### ⚙️ 開源自動化專案
 
